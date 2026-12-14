@@ -5,21 +5,21 @@
 class Vau < Formula
   desc "A terminal UI for browsing HashiCorp Vault"
   homepage "https://github.com/janosmiko/vau"
-  version "0.7.4"
+  version "0.7.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/janosmiko/vau/releases/download/v0.7.4/vau_0.7.4_darwin_amd64.zip"
-      sha256 "ec4f35e8c9a9c18becc70a3755e6431d68afdb7e930ca565746cea7c924f3598"
+      url "https://github.com/janosmiko/vau/releases/download/v0.7.5/vau_0.7.5_darwin_amd64.zip"
+      sha256 "16f3af1826bdf7c6a8c206c8c05f8a6a44880342a66112d797204f8088fafaeb"
 
       define_method(:install) do
         bin.install "vau"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/janosmiko/vau/releases/download/v0.7.4/vau_0.7.4_darwin_arm64.zip"
-      sha256 "42eaf1d9fbbf7f0342a42b3b60ec8c31ec8c61890382fea43ac04d2b4dad1dcd"
+      url "https://github.com/janosmiko/vau/releases/download/v0.7.5/vau_0.7.5_darwin_arm64.zip"
+      sha256 "42489a50f1fbab149129719bf2165c37fe24602af1554f2a4154dc902a9f3f06"
 
       define_method(:install) do
         bin.install "vau"
@@ -29,15 +29,15 @@ class Vau < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/janosmiko/vau/releases/download/v0.7.4/vau_0.7.4_linux_amd64.tar.gz"
-      sha256 "0a2c848e54807c77696f7eca70d13cc41ebac592b2233fb44587404687627e43"
+      url "https://github.com/janosmiko/vau/releases/download/v0.7.5/vau_0.7.5_linux_amd64.tar.gz"
+      sha256 "8ae15432f4688605d3df8c09e83660594924aede2339ef71121ae060939b8a54"
       define_method(:install) do
         bin.install "vau"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/janosmiko/vau/releases/download/v0.7.4/vau_0.7.4_linux_arm64.tar.gz"
-      sha256 "ef887bc2a47a785459e8aaaead62d2f8dac27ebfea50f6b3da13da42bcccd9ab"
+      url "https://github.com/janosmiko/vau/releases/download/v0.7.5/vau_0.7.5_linux_arm64.tar.gz"
+      sha256 "561eea0179af5e7092142b96f9d80fc36b941860991c6d6315357323523b64c6"
       define_method(:install) do
         bin.install "vau"
       end
