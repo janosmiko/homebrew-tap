@@ -5,7 +5,7 @@
 class Lfk < Formula
   desc "Lightning Fast Kubernetes navigator - keyboard-focused TUI for managing K8s clusters"
   homepage "https://github.com/janosmiko/lfk"
-  version "0.19.25"
+  version "0.19.26"
   license "Apache-2.0"
 
   depends_on "helm" => :optional
@@ -13,16 +13,16 @@ class Lfk < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/janosmiko/lfk/releases/download/v0.19.25/lfk_0.19.25_darwin_amd64.zip"
-      sha256 "ab967e514ad469013a9de1af3f2daeb1859166b01a06d3ed83a7250cb5ec5d8a"
+      url "https://github.com/janosmiko/lfk/releases/download/v0.19.26/lfk_0.19.26_darwin_amd64.zip"
+      sha256 "164063756b158d109f64737f4340313b215cf0081f8c6b0ec888e2606135593d"
 
       define_method(:install) do
         bin.install "lfk"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/janosmiko/lfk/releases/download/v0.19.25/lfk_0.19.25_darwin_arm64.zip"
-      sha256 "d15a1de01c5be1b54cbc039e6c041bb95bc087402125e53f61417ce21b9289d4"
+      url "https://github.com/janosmiko/lfk/releases/download/v0.19.26/lfk_0.19.26_darwin_arm64.zip"
+      sha256 "4398aab52efcd1080d4be4cf2188ae702fbd04b2e0345533abcda6e1fba01cf4"
 
       define_method(:install) do
         bin.install "lfk"
@@ -32,15 +32,15 @@ class Lfk < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/janosmiko/lfk/releases/download/v0.19.25/lfk_0.19.25_linux_amd64.tar.gz"
-      sha256 "954430b9677749ffe4ab5bc7f970a433f7e5d35dab0952b55a19818cb71d4e27"
+      url "https://github.com/janosmiko/lfk/releases/download/v0.19.26/lfk_0.19.26_linux_amd64.tar.gz"
+      sha256 "2804af9973371c8c572085f33614b3f3b47006006e0832df5e43fc7efe630ebf"
       define_method(:install) do
         bin.install "lfk"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/janosmiko/lfk/releases/download/v0.19.25/lfk_0.19.25_linux_arm64.tar.gz"
-      sha256 "0c28347e87af7612bf3bdd52c589ff760bbd2e59f3cec688feff5f102b1417e4"
+      url "https://github.com/janosmiko/lfk/releases/download/v0.19.26/lfk_0.19.26_linux_arm64.tar.gz"
+      sha256 "f5d111d3ed13da680e1b9d81d1fb23d48c3d4a50ddd92ed2e9842af1ec4718c6"
       define_method(:install) do
         bin.install "lfk"
       end
