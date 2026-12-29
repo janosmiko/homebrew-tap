@@ -1,6 +1,6 @@
 cask "calendar-blocker" do
-  version "0.2.0"
-  sha256 "8fbc6365fe6df0c6ff22e9ae7e9bf40167a171d140f8ba3e22f81d66b0850a59"
+  version "0.2.1"
+  sha256 "6fe085e8bc6f4a35294e017e1534a792d65078a7d71855fd47ef25229a069fd3"
 
   url "https://github.com/janosmiko/calendar-blocker/releases/download/v#{version}/CalendarBlocker.zip"
   name "Calendar Blocker"
